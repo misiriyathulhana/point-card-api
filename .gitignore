@@ -1,0 +1,10 @@
+.vs/
+bin/
+obj/
+Debug/
+Release/
+packages/
+*.user
+*.suo
+*.userprefs
+TestResults/

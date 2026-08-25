@@ -1,0 +1,56 @@
+[
+  {
+    "Title": "Summer Special",
+    "Description": "20% off on all items",
+    "Value": "20",
+    "UploadedImages": [
+      "http://localhost:62411/Uploads/Offers/07341e76-7d79-4af1-832a-81405c49bc23_p.jpg.png"
+    ],
+    "CreatedAt": "2025-11-08T12:19:51.5154772+05:30"
+  },
+  {
+    "Title": "Summer Special",
+    "Description": "20% off on all items",
+    "Value": "20",
+    "UploadedImages": [
+      "http://localhost:62411/Uploads/Offers/84b5e5c2-b831-4828-a174-0bc87ab0042e_p.jpg.png"
+    ],
+    "CreatedAt": "2025-11-08T12:20:40.2249815+05:30"
+  },
+  {
+    "Title": "Summer Special",
+    "Description": "20% off on all items",
+    "Value": "20",
+    "UploadedImages": [
+      "http://localhost:62411/Uploads/Offers/39ca1812-0047-41ce-bc71-ec6bdc4426a7_p.jpg.png"
+    ],
+    "CreatedAt": "2025-11-10T13:42:10.9170492+05:30"
+  },
+  {
+    "Title": "Summer Special",
+    "Description": "20% off on all items",
+    "Value": "20",
+    "UploadedImages": [
+      "http://localhost:62411/Uploads/Offers/8e24d26a-65bb-4888-875f-812f0d8f91aa_p.jpg.png"
+    ],
+    "CreatedAt": "2025-11-10T13:52:58.2763501+05:30"
+  },
+  {
+    "Title": "Summer Special",
+    "Description": "20% off on all items",
+    "Value": "20",
+    "UploadedImages": [
+      "http://localhost:62411/Uploads/Offers/ac0d8bb4-c637-4b88-bfc5-84344a1247ec_p.jpg.png"
+    ],
+    "CreatedAt": "2025-11-10T13:53:37.6797791+05:30"
+  },
+  {
+    "Title": "Summer Special",
+    "Description": "20% off on all items",
+    "Value": "20",
+    "UploadedImages": [
+      "http://localhost:62411/Uploads/Offers/6bea66ed-c541-43fd-a3a8-62ff26fed04d_p.jpg.png"
+    ],
+    "CreatedAt": "2025-11-14T14:19:51.2151556+05:30"
+  }
+]
